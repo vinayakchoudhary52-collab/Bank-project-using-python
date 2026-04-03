@@ -23,12 +23,11 @@ class BankAccount:
         print("Current balance:", self.balance)
 
 
-# 🔹 Main Program
 name = input("Enter your name: ")
-account = BankAccount(name, 1000)   # starting balance
+account = BankAccount(name, 1000) 
 
 while True:
-    print("\n1. Deposit")
+    print("1. Deposit")
     print("2. Withdraw")
     print("3. Check Balance")
     print("4. Exit")
